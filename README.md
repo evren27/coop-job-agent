@@ -27,6 +27,3 @@ The main problem was that it sometimes sent me a job without reading the full po
 - [x] Test 30 postings
 - [x] Fix the most common mistake
 - [ ] Test the new version and compare the results
-- [ ] Check 30 postings and share the first scores
-- [ ] Fix the most common mistake
-- [ ] Test it again and compare the results
